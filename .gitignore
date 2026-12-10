@@ -1,0 +1,28 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+*.iml
+
+# Local databases & credentials (never commit real credentials)
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+
+# Tooling output
+node_modules/
+vendor/
+build/
+dist/
+coverage/
+pgadmin/
+*.log
+
+# Seed artifacts that are machine-specific
+dump-*.pg
+export-*.sql
